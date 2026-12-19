@@ -1,0 +1,24 @@
+Example:
+My shape is : (4, 2)
+My new shape is : (2, 2)
+[[1.8, 78.4], [2.15, 102.7]]
+My shape is : (4, 2)
+My new shape is : (1, 2)
+[[2.15, 102.7]]
+Family type:
+AssertionError: Family must be a list.
+None
+Dimensions:
+AssertionError: All elements must be lists.
+None
+Element dimensions:
+AssertionError: All elements must be int or float.
+None
+Element shape:
+AssertionError: All sub lists must have the same length.
+None
+Invalid args:
+AssertionError: Start and end have to be ints.
+None
+AssertionError: Start and end have to be ints.
+None

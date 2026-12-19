@@ -1,0 +1,37 @@
+Example:
+[22.507863455018317, 29.0359168241966] <class 'list'>
+[False, True]
+Negative:
+AssertionError: All values must be positive.
+None <class 'NoneType'>
+AssertionError: Can not be None.
+None
+Size:
+AssertionError: Lists must be the same length.
+None <class 'NoneType'>
+AssertionError: Can not be None.
+None
+Type:
+AssertionError: Lists must be 1D.
+None <class 'NoneType'>
+AssertionError: Can not be None.
+None
+None:
+AssertionError: Can not be None.
+None <class 'NoneType'>
+AssertionError: Can not be None.
+None
+Element type:
+AssertionError: All values must be numeric.
+None <class 'NoneType'>
+AssertionError: Can not be None.
+None
+Dimension:
+AssertionError: Lists must be 1D.
+None <class 'NoneType'>
+AssertionError: Can not be None.
+None
+Negative limit:
+[22.507863455018317, 29.0359168241966] <class 'list'>
+AssertionError: Limit must be positive.
+None

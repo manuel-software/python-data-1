@@ -1,0 +1,7 @@
+# name | exercise | command (run as `python <command>` in the exercise folder) | what it shows
+bmi          | ex00 | tester.py      | BMI from two lists with numpy, a limit, and every kind of bad input
+slice        | ex01 | tester.py      | slicing a 2D list with numpy, shapes before and after, and bad input
+load         | ex02 | tester.py      | an image loaded into an RGB array, and a missing file
+zoom         | ex03 | zoom.py        | a 400×400 grey crop of the image, shown on its axes
+rotate       | ex04 | rotate.py      | the crop transposed by hand, without numpy's transpose
+pimp         | ex05 | tester.py      | invert, red, green, blue and grey filters with array operations only
