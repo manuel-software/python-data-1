@@ -6,7 +6,7 @@ def main():
     Main function to test the slicing on a predefined 2D list.
     """
 
-    print("Subject:")
+    print("Example:")
     family = [
         [1.80, 78.4],
         [2.15, 102.7],
