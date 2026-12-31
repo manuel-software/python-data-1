@@ -23,4 +23,4 @@ jobs:
       - name: flake8
         run: flake8 .
       - name: Recorded cases
-        run: python tests/run.py
+        run: python tests/golden_run.py
