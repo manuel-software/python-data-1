@@ -9,8 +9,8 @@ Part 1 of five small Python modules. Docs for all five, with every recorded outp
 ```sh
 pip install -r requirements.txt   # numpy, pillow, matplotlib
 (cd ex00 && python tester.py)
-python tests/run.py               # every case below, compared with tests/out/
-python tests/run.py --update      # record new outputs
+python tests/golden_run.py        # every case below, compared with tests/out/
+python tests/golden_run.py --update  # record new outputs
 flake8 .
 ```
 
